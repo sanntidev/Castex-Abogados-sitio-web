@@ -1,0 +1,141 @@
+/* Castex Pauls Abogados — Estilos Complementarios */
+
+:root {
+  --color-navy: #0f172a;
+  --color-navy-light: #1e293b;
+  --color-gold: #b48a3e;
+  --color-gold-bright: #c59b27;
+  --color-bronze-text: #8f6b24;
+  --color-slate-text: #334155;
+  --color-smoke: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-smoke);
+  color: var(--color-navy);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Textura arquitectónica sutil para superficies oscuras institucionales */
+.bg-architectural {
+  background-color: #0f172a;
+  background-image:
+    radial-gradient(circle at 84% 16%, rgba(180, 138, 62, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 12% 86%, rgba(197, 155, 39, 0.08) 0%, transparent 42%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+}
+
+/* Degradado direccional sobre la fotografía arquitectónica del Hero */
+.hero-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.35) 0%,
+    rgba(15, 23, 42, 0.88) 45%,
+    #0f172a 78%
+  );
+}
+
+@media (min-width: 1024px) {
+  .hero-scrim {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(15, 23, 42, 0.72) 0%,
+        rgba(15, 23, 42, 0.08) 22%,
+        rgba(15, 23, 42, 0.08) 72%,
+        rgba(15, 23, 42, 0.92) 100%
+      ),
+      linear-gradient(
+        90deg,
+        #0f172a 44%,
+        rgba(15, 23, 42, 0.72) 64%,
+        rgba(15, 23, 42, 0.25) 100%
+      );
+  }
+}
+
+/* Acordeón suave con CSS Grid */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+  opacity: 0;
+}
+
+.accordion-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel-inner {
+  overflow: hidden;
+}
+
+/* Tarjeta de área de práctica interactiva */
+.practice-card {
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.practice-card:hover {
+  transform: translateY(-3px);
+}
+
+.practice-card.is-selected {
+  border-color: #b48a3e;
+  box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.16), 0 0 0 1px rgba(180, 138, 62, 0.45);
+}
+
+/* Navbar al hacer scroll */
+.site-header.is-scrolled {
+  background-color: rgba(15, 23, 42, 0.97);
+  box-shadow: 0 10px 30px -10px rgba(2, 6, 23, 0.48);
+  border-bottom-color: rgba(180, 138, 62, 0.28);
+}
+
+/* Modal de biografía profesional */
+.team-modal {
+  transition: opacity 0.22s ease;
+}
+
+.team-modal-dialog {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+}
+
+/* Anillo de foco accesible */
+:focus-visible {
+  outline: 2px solid #c59b27;
+  outline-offset: 2px;
+}
+
+/* Scrollbar sutil en vista previa de consulta */
+.preview-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.preview-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.25);
+}
+.preview-scroll::-webkit-scrollbar-thumb {
+  background: rgba(180, 138, 62, 0.5);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .accordion-panel,
+  .practice-card,
+  .team-modal,
+  .team-modal-dialog {
+    transition: none;
+  }
+}
