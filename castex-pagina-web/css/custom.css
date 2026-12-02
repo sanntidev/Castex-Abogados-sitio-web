@@ -34,12 +34,20 @@ body {
   background-size: auto, auto, 48px 48px, 48px 48px;
 }
 
-/* Degradado direccional sobre la fotografía arquitectónica del Hero */
+/* Fotografía real de la torre corporativa en Hero (estilo Luna & Elli) */
+.hero-tower-bg {
+  background-image: url('../assets/img/office-aerial.jpg');
+  background-position: right center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Degradado direccional + velo institucional sobre la torre en el Hero */
 .hero-scrim {
   background: linear-gradient(
     180deg,
     rgba(15, 23, 42, 0.35) 0%,
-    rgba(15, 23, 42, 0.88) 45%,
+    rgba(15, 23, 42, 0.86) 44%,
     #0f172a 78%
   );
 }
@@ -50,15 +58,55 @@ body {
       linear-gradient(
         180deg,
         rgba(15, 23, 42, 0.72) 0%,
-        rgba(15, 23, 42, 0.08) 22%,
-        rgba(15, 23, 42, 0.08) 72%,
+        rgba(15, 23, 42, 0.14) 22%,
+        rgba(15, 23, 42, 0.16) 74%,
         rgba(15, 23, 42, 0.92) 100%
       ),
       linear-gradient(
         90deg,
-        #0f172a 44%,
-        rgba(15, 23, 42, 0.72) 64%,
-        rgba(15, 23, 42, 0.25) 100%
+        #0f172a 41%,
+        rgba(15, 23, 42, 0.78) 54%,
+        rgba(15, 23, 42, 0.34) 74%,
+        rgba(15, 23, 42, 0.22) 100%
+      );
+  }
+}
+
+/* Difuminado panorámico y bordes suaves para Sede Institucional */
+.sede-panoramic-scrim {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.45) 0%,
+      rgba(15, 23, 42, 0.28) 38%,
+      rgba(15, 23, 42, 0.88) 72%,
+      #0f172a 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(15, 23, 42, 0.85) 0%,
+      rgba(15, 23, 42, 0.25) 50%,
+      rgba(15, 23, 42, 0.85) 100%
+    );
+}
+
+@media (min-width: 1024px) {
+  .sede-panoramic-scrim {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(15, 23, 42, 0.55) 0%,
+        rgba(15, 23, 42, 0.18) 30%,
+        rgba(15, 23, 42, 0.28) 70%,
+        rgba(15, 23, 42, 0.92) 100%
+      ),
+      linear-gradient(
+        90deg,
+        #0f172a 0%,
+        rgba(15, 23, 42, 0.92) 38%,
+        rgba(15, 23, 42, 0.52) 64%,
+        rgba(15, 23, 42, 0.65) 88%,
+        #0f172a 100%
       );
   }
 }

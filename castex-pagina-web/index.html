@@ -190,29 +190,14 @@
          A. HERO PRINCIPAL (AUTORIDAD Y DISCRECIÓN) + 3 PILARES
          ======================================================================= -->
     <section id="inicio" class="bg-navy text-white pt-64 sm:pt-72 lg:pt-36 relative overflow-hidden flex flex-col justify-between min-h-[calc(100vh-1rem)]">
-      <!-- Fondo Fotográfico Real de las Oficinas + Degradado Direccional -->
+      <!-- Fondo Fotográfico Real: Torre Corporativa Cerrito 1290 alineada a la derecha (estilo Luna & Elli) -->
       <div class="absolute inset-0 z-0 bg-navy" aria-hidden="true">
-        <div id="hero-office-slides" class="absolute inset-x-0 top-14 sm:top-16 h-[400px] sm:h-[480px] lg:inset-y-0 lg:top-0 lg:h-auto lg:left-auto lg:right-0 lg:w-[60%]">
-          <img
-            src="./assets/img/office-hero-1.jpg"
-            alt="Sala de reuniones principal de Castex Pauls Abogados en Barrio Norte, CABA"
-            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-90"
-          />
-          <img
-            src="./assets/img/office-3.jpg"
-            alt="Sala de directorio con vista panorámica de Buenos Aires en Castex Pauls Abogados"
-            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
-          />
-          <img
-            src="./assets/img/office-7.jpg"
-            alt="Biblioteca jurídica de Castex Pauls Abogados"
-            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
-          />
-          <img
-            src="./assets/img/office-2.jpg"
-            alt="Despacho institucional de Castex Pauls Abogados en Cerrito 1290"
-            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
-          />
+        <div
+          class="hero-tower-bg absolute inset-x-0 top-14 sm:top-16 h-[400px] sm:h-[480px] lg:inset-y-0 lg:top-0 lg:h-auto lg:left-auto lg:right-0 lg:w-[60%]"
+          role="img"
+          aria-label="Torre corporativa de vidrio en Cerrito 1290, Barrio Norte, Buenos Aires — sede de Castex Pauls Abogados"
+        >
+          <div class="absolute inset-0 bg-navy/20 backdrop-blur-[0.5px]"></div>
           <div class="hero-scrim absolute inset-0 lg:hidden"></div>
         </div>
         <div class="hero-scrim hidden lg:block absolute inset-0"></div>
@@ -586,28 +571,25 @@
           </div>
         </div>
 
-        <!-- Bloque Institucional: Oficinas en Barrio Norte, CABA -->
+        <!-- Bloque Institucional: Oficinas en Barrio Norte, CABA (Foto panorámica interior difuminada) -->
         <div class="relative rounded-2xl overflow-hidden border border-gold/35 shadow-xl bg-[#0F172A]">
-          <div class="relative aspect-[3/2] lg:aspect-auto lg:absolute lg:inset-0">
+          <div class="relative aspect-[16/10] sm:aspect-[2/1] lg:aspect-auto lg:absolute lg:inset-0">
             <img
-              src="./assets/img/office-7.jpg"
-              alt="Biblioteca jurídica y pasillo principal de Castex Pauls Abogados en Barrio Norte, CABA"
+              src="./assets/img/office-5.jpg"
+              alt="Vista panorámica interior de las oficinas de Castex Pauls Abogados en Cerrito 1290, Barrio Norte, CABA"
               loading="lazy"
-              class="w-full h-full object-cover object-center opacity-75"
+              class="w-full h-full object-cover object-center opacity-85"
             />
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/45 to-transparent lg:bg-gradient-to-r lg:from-[#0F172A] lg:via-[#0F172A]/92 lg:to-[#0F172A]/50"
-              aria-hidden="true"
-            ></div>
+            <div class="sede-panoramic-scrim absolute inset-0" aria-hidden="true"></div>
           </div>
 
-          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10 lg:p-12 -mt-6 lg:mt-0">
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10 lg:p-14 -mt-8 lg:mt-0">
             <div class="lg:col-span-7 text-white">
               <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-gold mb-3">
                 <span class="w-2 h-2 rounded-full bg-gold shrink-0" aria-hidden="true"></span>
                 <span>Sede Institucional · Barrio Norte, CABA</span>
               </span>
-              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white leading-snug mb-3">
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white leading-snug mb-3 drop-shadow-sm">
                 Atención presencial con cita previa y cobertura internacional
               </h3>
               <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl mb-6">
@@ -625,7 +607,7 @@
                 </a>
                 <a
                   href="tel:+541148164118"
-                  class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-white/25 hover:border-gold/70 bg-white/10 text-white font-medium text-xs sm:text-sm transition-colors"
+                  class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-white/25 hover:border-gold/70 bg-slate-900/60 hover:bg-slate-900/80 backdrop-blur-sm text-white font-medium text-xs sm:text-sm transition-colors"
                 >
                   <span>Llamar al +54 11 4816-4118</span>
                 </a>
@@ -633,18 +615,13 @@
             </div>
 
             <div class="lg:col-span-5 flex lg:justify-end">
-              <div class="w-full max-w-sm rounded-xl overflow-hidden border border-gold/45 bg-[#0F172A]/92 backdrop-blur-sm shadow-2xl">
-                <img
-                  src="./assets/img/office-aerial.jpg"
-                  alt="Edificio de Castex Pauls Abogados en Cerrito 1290, Barrio Norte, Buenos Aires"
-                  loading="lazy"
-                  class="w-full h-44 object-cover object-center"
-                />
-                <div class="p-5 space-y-2 text-xs sm:text-sm text-slate-200">
-                  <div class="flex items-center justify-between border-b border-white/10 pb-2 mb-2">
-                    <span class="font-serif text-base font-semibold text-white">Cerrito 1290, Piso 9º</span>
-                    <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Barrio Norte</span>
-                  </div>
+              <div class="w-full max-w-sm rounded-xl border border-gold/45 bg-[#0F172A]/85 backdrop-blur-md shadow-2xl p-6 space-y-3">
+                <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                  <span class="font-serif text-lg font-semibold text-white">Cerrito 1290, Piso 9º</span>
+                  <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Barrio Norte</span>
+                </div>
+                <div class="space-y-2.5 text-xs sm:text-sm text-slate-200">
+                  <p><strong class="text-white">Código Postal:</strong> C1010AAZ · CABA</p>
                   <p><strong class="text-white">Teléfono:</strong> <a href="tel:+541148164118" class="text-gold hover:underline">+54 11 4816-4118</a></p>
                   <p><strong class="text-white">Email:</strong> <a href="mailto:info@castexpauls.com.ar" class="text-gold hover:underline">info@castexpauls.com.ar</a></p>
                   <p><strong class="text-white">Horario:</strong> Lun a Vie de 9:00 a 19:00 hs</p>

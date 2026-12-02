@@ -958,26 +958,10 @@
   }
 
   /* =========================================================================
-     6. CARRUSEL SUTIL DE OFICINAS EN HERO + INICIALIZACIÓN GENERAL
+     6. INICIALIZACIÓN GENERAL
      ========================================================================= */
-  function initHeroOfficeSlider() {
-    const slides = document.querySelectorAll('#hero-office-slides .hero-slide');
-    if (slides.length <= 1) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    let current = 0;
-    setInterval(() => {
-      slides[current].classList.remove('opacity-90');
-      slides[current].classList.add('opacity-0');
-      current = (current + 1) % slides.length;
-      slides[current].classList.remove('opacity-0');
-      slides[current].classList.add('opacity-90');
-    }, 6000);
-  }
-
   document.addEventListener('DOMContentLoaded', () => {
     initNavbar();
-    initHeroOfficeSlider();
     renderPillars();
     renderPracticeCards();
     renderActiveAreaDetail();
