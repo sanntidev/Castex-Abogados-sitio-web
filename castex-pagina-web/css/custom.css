@@ -110,6 +110,17 @@ body {
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
 }
 
+/* Retratos del equipo: encuadre superior centrado para preservar rostros */
+.team-portrait {
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Transición suave para el carrusel de oficinas en el Hero */
+.hero-slide {
+  transition: opacity 1.1s ease-in-out;
+}
+
 /* Anillo de foco accesible */
 :focus-visible {
   outline: 2px solid #c59b27;
@@ -135,7 +146,8 @@ body {
   .accordion-panel,
   .practice-card,
   .team-modal,
-  .team-modal-dialog {
+  .team-modal-dialog,
+  .hero-slide {
     transition: none;
   }
 }

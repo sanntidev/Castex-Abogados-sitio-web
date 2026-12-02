@@ -51,6 +51,7 @@ window.CASTEX_PAULS_DATA = {
       shortName: 'Dr. Francisco Castex',
       fullName: 'Dr. Francisco Castex',
       initials: 'FC',
+      photo: './assets/img/team-francisco-castex.jpg',
       role: 'Socio · Penal Económico, Compliance y RPPJ',
       specialtyHint: 'Compliance / RPPJ / Penal Económico'
     },
@@ -59,6 +60,7 @@ window.CASTEX_PAULS_DATA = {
       shortName: 'Dr. Luciano Pauls',
       fullName: 'Dr. Luciano Pauls',
       initials: 'LP',
+      photo: './assets/img/team-luciano-pauls.jpg',
       role: 'Socio · Penal Tributario, Federal y Aduanero',
       specialtyHint: 'Penal Tributario / Federal / Aduanero'
     },
@@ -67,6 +69,7 @@ window.CASTEX_PAULS_DATA = {
       shortName: 'Dra. Rosario Alessandretti',
       fullName: 'Dra. Rosario Alessandretti',
       initials: 'RA',
+      photo: './assets/img/team-rosario-alessandretti.jpg',
       role: 'Socia · Penal Internacional, Ciberdelitos y Procesal',
       specialtyHint: 'Penal Internacional / Ciberdelitos / Procesal'
     }
@@ -244,6 +247,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dr. Francisco Castex',
         role: 'Socio',
         initials: 'FC',
+        photo: './assets/img/team-francisco-castex.jpg',
+        photoAlt: 'Retrato profesional del Dr. Francisco Castex, Socio de Castex Pauls Abogados',
         category: 'Socio',
         summary:
           'Doctor en Derecho (UBA). Profesor de grado y posgrado en UBA y UCEMA. Autor de "Responsabilidad penal de las personas jurídicas (RPPJ) y Compliance". Oficial del Business Crime Committee (IBA).',
@@ -256,6 +261,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dr. Luciano Pauls',
         role: 'Socio',
         initials: 'LP',
+        photo: './assets/img/team-luciano-pauls.jpg',
+        photoAlt: 'Retrato profesional del Dr. Luciano Pauls, Socio de Castex Pauls Abogados',
         category: 'Socio',
         summary:
           'Graduado en la Universidad de Belgrano y especialista en Derecho Penal (UP). Ex secretario en Juzgados y Defensoría Federal y a cargo de la Secretaría Penal Tributaria de San Isidro.',
@@ -268,6 +275,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dra. Rosario Alessandretti',
         role: 'Socia',
         initials: 'RA',
+        photo: './assets/img/team-rosario-alessandretti.jpg',
+        photoAlt: 'Retrato profesional de la Dra. Rosario Alessandretti, Socia de Castex Pauls Abogados',
         category: 'Socia',
         summary:
           'Graduada con honores (UBA) y Magíster en Derecho Penal (UdeSA). Becaria en Würzburg e investigación en Göttingen (Alemania). Ganadora del Concurso CPI ante la Corte Penal Internacional.',
@@ -282,6 +291,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dr. Marcos Salvador Rinaldi',
         role: 'Asociado',
         initials: 'MR',
+        photo: './assets/img/team-marcos-rinaldi.jpg',
+        photoAlt: 'Retrato profesional del Dr. Marcos Salvador Rinaldi, Asociado de Castex Pauls Abogados',
         category: 'Asociado',
         summary:
           'Graduado con honores (UBA), maestrando en Derecho Penal (UdeSA). Docente en UBA y profesor en UCEMA.',
@@ -294,6 +305,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dr. Javier Urrutia Fino',
         role: 'Asociado',
         initials: 'JU',
+        photo: './assets/img/team-javier-urrutia-fino.jpg',
+        photoAlt: 'Retrato profesional del Dr. Javier Urrutia Fino, Asociado de Castex Pauls Abogados',
         category: 'Asociado',
         summary:
           'Graduado (UBA), maestrando en Derecho Penal (UBA). Autor en publicaciones especializadas y docente en UBA y UCEMA.',
@@ -306,6 +319,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dr. Santiago Venditti',
         role: 'Asociado',
         initials: 'SV',
+        photo: './assets/img/team-santiago-venditti.jpg',
+        photoAlt: 'Retrato profesional del Dr. Santiago Venditti, Asociado de Castex Pauls Abogados',
         category: 'Asociado',
         summary:
           'Graduado con honores (UBA), maestrando en Derecho Penal (UBA). Diplomado en Ciberdelincuencia (Austral) y Penal Económico (UBA).',
@@ -318,6 +333,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dra. Victoria Inés Osácar',
         role: 'Asociada',
         initials: 'VO',
+        photo: './assets/img/team-victoria-osacar.jpg',
+        photoAlt: 'Retrato profesional de la Dra. Victoria Inés Osácar, Asociada de Castex Pauls Abogados',
         category: 'Asociada',
         summary:
           'Graduada en la UNLP. Docente de Teoría del Delito (UBA) y profesora de Derecho Penal y Procesal Penal (UCEMA).',
@@ -330,6 +347,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Dra. Melina Daniela Longo',
         role: 'Asociada',
         initials: 'ML',
+        photo: './assets/img/team-melina-longo.jpg',
+        photoAlt: 'Retrato profesional de la Dra. Melina Daniela Longo, Asociada de Castex Pauls Abogados',
         category: 'Asociada',
         summary:
           'Graduada con honores (UBA). Docente de Régimen del Proceso Penal (UBA). Miembro del CPACF.',
@@ -344,6 +363,8 @@ window.CASTEX_PAULS_DATA = {
         name: 'Bernardo Sanabria',
         role: 'Paralegal',
         initials: 'BS',
+        photo: './assets/img/team-bernardo-sanabria.jpg',
+        photoAlt: 'Retrato profesional de Bernardo Sanabria, Paralegal de Castex Pauls Abogados',
         category: 'Paralegal',
         summary:
           'Ingresó al Estudio en 1990. Más de tres décadas de experiencia en gestión administrativa y soporte extrajudicial.',

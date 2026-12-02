@@ -624,7 +624,7 @@
     const previewEl = document.getElementById('whatsapp-message-preview');
     const recipientNameEl = document.getElementById('whatsapp-recipient-name');
     const recipientRoleEl = document.getElementById('whatsapp-recipient-role');
-    const recipientAvatarEl = document.getElementById('whatsapp-recipient-initials');
+    const recipientPhotoEl = document.getElementById('whatsapp-recipient-photo');
     const whatsappLink = document.getElementById('whatsapp-submit-link');
     const emailLink = document.getElementById('email-submit-link');
 
@@ -640,7 +640,10 @@
     if (previewEl) previewEl.textContent = message;
     if (recipientNameEl) recipientNameEl.textContent = partner.fullName;
     if (recipientRoleEl) recipientRoleEl.textContent = partner.role;
-    if (recipientAvatarEl) recipientAvatarEl.textContent = partner.initials;
+    if (recipientPhotoEl && partner.photo) {
+      recipientPhotoEl.src = partner.photo;
+      recipientPhotoEl.alt = partner.fullName;
+    }
     if (whatsappLink) {
       whatsappLink.href = waUrl;
       whatsappLink.setAttribute('aria-label', `Enviar consulta confidencial por WhatsApp dirigida a ${partner.fullName}`);
@@ -720,23 +723,30 @@
       .join('');
 
     return `
-      <article class="rounded-2xl bg-white border ${
+      <article class="group rounded-2xl bg-white border ${
         isPartner ? 'border-slate-200 shadow-sm hover:shadow-xl' : 'border-slate-200/90 shadow-sm hover:shadow-md'
       } overflow-hidden transition-all flex flex-col justify-between">
         <div>
-          <!-- Encabezado con Monograma Elegante / Espacio preparado para retrato profesional -->
-          <div class="bg-navy px-6 py-6 flex items-center gap-4 border-b border-gold/25">
-            <div class="w-16 h-16 rounded-full bg-navy-light border-2 border-gold/75 flex items-center justify-center shrink-0 shadow-inner">
-              <span class="font-serif text-xl font-semibold tracking-wider text-gold">${escapeHtml(member.initials)}</span>
+          <!-- Retrato real del profesional con encuadre superior centrado -->
+          <div class="bg-navy p-4 pb-0">
+            <div class="relative aspect-square w-full rounded-t-xl overflow-hidden border border-b-0 border-gold/45 bg-navy-light">
+              <img
+                src="${escapeHtml(member.photo)}"
+                alt="${escapeHtml(member.photoAlt || `${member.name} — ${member.role}`)}"
+                loading="lazy"
+                class="team-portrait w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+              />
+              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-navy via-navy/55 to-transparent pointer-events-none" aria-hidden="true"></div>
             </div>
-            <div class="min-w-0">
-              <span class="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-gold mb-1">
-                ${escapeHtml(member.role)}
-              </span>
-              <h4 class="font-serif text-xl font-semibold text-white leading-snug">
-                ${escapeHtml(member.name)}
-              </h4>
-            </div>
+          </div>
+
+          <div class="bg-navy px-6 py-4 border-b border-gold/25">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-gold mb-1">
+              ${escapeHtml(member.role)}
+            </span>
+            <h4 class="font-serif text-xl font-semibold text-white leading-snug">
+              ${escapeHtml(member.name)}
+            </h4>
           </div>
 
           <div class="p-6">
@@ -794,13 +804,18 @@
         .map(
           (member) => `
           <article class="rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div class="flex items-start sm:items-center gap-4">
-              <div class="w-16 h-16 rounded-full bg-navy border-2 border-gold/75 flex items-center justify-center shrink-0">
-                <span class="font-serif text-xl font-semibold tracking-wider text-gold">${escapeHtml(member.initials)}</span>
+            <div class="flex items-start sm:items-center gap-5">
+              <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-navy border-2 border-gold/70 shrink-0 shadow-md">
+                <img
+                  src="${escapeHtml(member.photo)}"
+                  alt="${escapeHtml(member.photoAlt || `${member.name} — ${member.role}`)}"
+                  loading="lazy"
+                  class="team-portrait w-full h-full object-cover object-top"
+                />
               </div>
               <div>
-                <div class="flex flex-wrap items-center gap-2.5 mb-1">
-                  <h4 class="font-serif text-xl font-semibold text-navy">${escapeHtml(member.name)}</h4>
+                <div class="flex flex-wrap items-center gap-2.5 mb-1.5">
+                  <h4 class="font-serif text-xl sm:text-2xl font-semibold text-navy">${escapeHtml(member.name)}</h4>
                   <span class="text-[11px] font-bold uppercase tracking-[0.18em] px-2.5 py-0.5 rounded-full bg-amber-50 text-bronze border border-amber-200">
                     ${escapeHtml(member.role)}
                   </span>
@@ -851,7 +866,7 @@
   function openTeamModal(memberId, triggerEl) {
     const member = ALL_TEAM_MEMBERS.find((m) => m.id === memberId);
     const modal = document.getElementById('team-bio-modal');
-    const initialsEl = document.getElementById('modal-member-initials');
+    const photoEl = document.getElementById('modal-member-photo');
     const roleEl = document.getElementById('modal-member-role');
     const nameEl = document.getElementById('modal-member-name');
     const bioEl = document.getElementById('modal-member-bio');
@@ -863,7 +878,10 @@
 
     state.lastModalTrigger = triggerEl || document.activeElement;
 
-    if (initialsEl) initialsEl.textContent = member.initials;
+    if (photoEl && member.photo) {
+      photoEl.src = member.photo;
+      photoEl.alt = member.photoAlt || member.name;
+    }
     if (roleEl) roleEl.textContent = member.role;
     if (nameEl) nameEl.textContent = member.name;
     if (bioEl) bioEl.textContent = member.bio;
@@ -940,10 +958,26 @@
   }
 
   /* =========================================================================
-     6. INICIALIZACIÓN GENERAL
+     6. CARRUSEL SUTIL DE OFICINAS EN HERO + INICIALIZACIÓN GENERAL
      ========================================================================= */
+  function initHeroOfficeSlider() {
+    const slides = document.querySelectorAll('#hero-office-slides .hero-slide');
+    if (slides.length <= 1) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove('opacity-90');
+      slides[current].classList.add('opacity-0');
+      current = (current + 1) % slides.length;
+      slides[current].classList.remove('opacity-0');
+      slides[current].classList.add('opacity-90');
+    }, 6000);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initNavbar();
+    initHeroOfficeSlider();
     renderPillars();
     renderPracticeCards();
     renderActiveAreaDetail();

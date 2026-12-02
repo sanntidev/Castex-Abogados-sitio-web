@@ -20,12 +20,8 @@
   <meta property="og:url" content="https://castexpauls.com.ar/" />
   <meta property="og:locale" content="es_AR" />
 
-  <!-- Favicon SVG -->
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230F172A' stroke='%23B48A3E' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23C59B27'%3ECP%3C/text%3E%3C/svg%3E"
-  />
+  <!-- Favicon oficial -->
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
 
   <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -105,41 +101,23 @@
   >
     <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
       <div class="h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
-        <!-- Logo Tipográfico Institucional -->
+        <!-- Logo Oficial Institucional -->
         <a
           href="#inicio"
-          class="flex items-center gap-2.5 sm:gap-3 group min-w-0 shrink"
+          class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0 shrink"
           aria-label="Inicio Castex Pauls Abogados"
         >
-          <svg
-            viewBox="0 0 48 48"
-            class="h-10 w-10 sm:h-11 sm:w-11 rounded-full ring-2 ring-gold/65 bg-navy-light shadow-md shadow-black/40 shrink-0 transition-transform group-hover:scale-105"
-            role="img"
-            aria-label="Monograma CP"
-          >
-            <circle cx="24" cy="24" r="23" fill="#0F172A" />
-            <circle cx="24" cy="24" r="19.5" fill="none" stroke="#B48A3E" stroke-opacity="0.45" stroke-width="1" />
-            <text
-              x="24"
-              y="29"
-              text-anchor="middle"
-              font-family="'Playfair Display', Georgia, serif"
-              font-weight="700"
-              font-size="15.5"
-              letter-spacing="0.5"
-              fill="#C59B27"
-            >CP</text>
-          </svg>
-          <div class="leading-tight min-w-0">
-            <span class="block sm:inline font-serif text-[15px] sm:text-xl font-semibold tracking-tight text-white">
-              Castex Pauls
-            </span>
-            <span class="hidden sm:inline text-gold/75 font-normal mx-1">|</span>
-            <span class="block sm:inline font-sans text-[10px] sm:text-sm uppercase tracking-[0.18em] sm:tracking-[0.16em] text-gold font-semibold">
+          <img
+            src="./assets/img/logo-castex-pauls-white.png"
+            alt="Castex Pauls Abogados"
+            class="h-8 sm:h-10 w-auto object-contain shrink-0 transition-opacity group-hover:opacity-90"
+          />
+          <div class="hidden sm:block border-l border-gold/45 pl-3 leading-tight min-w-0">
+            <span class="block font-sans text-[11px] uppercase tracking-[0.22em] text-gold font-semibold">
               Abogados
             </span>
-            <span class="hidden sm:block text-[10px] uppercase tracking-[0.2em] text-slate-400 font-medium truncate">
-              Derecho Penal · Compliance · Litigios Complejos
+            <span class="block text-[10px] uppercase tracking-[0.16em] text-slate-400 font-medium truncate">
+              Derecho Penal · Compliance
             </span>
           </div>
         </a>
@@ -212,13 +190,28 @@
          A. HERO PRINCIPAL (AUTORIDAD Y DISCRECIÓN) + 3 PILARES
          ======================================================================= -->
     <section id="inicio" class="bg-navy text-white pt-64 sm:pt-72 lg:pt-36 relative overflow-hidden flex flex-col justify-between min-h-[calc(100vh-1rem)]">
-      <!-- Fondo Fotográfico Arquitectónico + Degradado Direccional -->
+      <!-- Fondo Fotográfico Real de las Oficinas + Degradado Direccional -->
       <div class="absolute inset-0 z-0 bg-navy" aria-hidden="true">
-        <div class="absolute inset-x-0 top-14 sm:top-16 h-[400px] sm:h-[480px] lg:inset-y-0 lg:top-0 lg:h-auto lg:left-auto lg:right-0 lg:w-[58%]">
+        <div id="hero-office-slides" class="absolute inset-x-0 top-14 sm:top-16 h-[400px] sm:h-[480px] lg:inset-y-0 lg:top-0 lg:h-auto lg:left-auto lg:right-0 lg:w-[60%]">
           <img
-            src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1400&q=80"
-            alt="Biblioteca jurídica y arquitectura sobria de Castex Pauls Abogados en Buenos Aires"
-            class="w-full h-full object-cover object-center opacity-85"
+            src="./assets/img/office-hero-1.jpg"
+            alt="Sala de reuniones principal de Castex Pauls Abogados en Barrio Norte, CABA"
+            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-90"
+          />
+          <img
+            src="./assets/img/office-3.jpg"
+            alt="Sala de directorio con vista panorámica de Buenos Aires en Castex Pauls Abogados"
+            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
+          />
+          <img
+            src="./assets/img/office-7.jpg"
+            alt="Biblioteca jurídica de Castex Pauls Abogados"
+            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
+          />
+          <img
+            src="./assets/img/office-2.jpg"
+            alt="Despacho institucional de Castex Pauls Abogados en Cerrito 1290"
+            class="hero-slide absolute inset-0 w-full h-full object-cover object-center opacity-0"
           />
           <div class="hero-scrim absolute inset-0 lg:hidden"></div>
         </div>
@@ -460,11 +453,13 @@
           <div class="lg:col-span-5 lg:sticky lg:top-28">
             <div class="rounded-2xl bg-navy-light border border-gold/40 p-6 sm:p-7 shadow-2xl">
               <div class="flex items-center gap-3 pb-4 mb-5 border-b border-white/10">
-                <div
-                  id="whatsapp-recipient-initials"
-                  class="w-11 h-11 rounded-full bg-gold/20 border border-gold text-gold font-serif font-semibold flex items-center justify-center shrink-0"
-                >
-                  FC
+                <div class="w-12 h-12 rounded-full overflow-hidden bg-gold/20 border border-gold shrink-0">
+                  <img
+                    id="whatsapp-recipient-photo"
+                    src="./assets/img/team-francisco-castex.jpg"
+                    alt="Dr. Francisco Castex"
+                    class="team-portrait w-full h-full object-cover object-top"
+                  />
                 </div>
                 <div class="min-w-0">
                   <p class="text-[11px] uppercase tracking-widest text-gold font-semibold">
@@ -595,13 +590,13 @@
         <div class="relative rounded-2xl overflow-hidden border border-gold/35 shadow-xl bg-[#0F172A]">
           <div class="relative aspect-[3/2] lg:aspect-auto lg:absolute lg:inset-0">
             <img
-              src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80"
-              alt="Oficinas de Castex Pauls Abogados en Barrio Norte, Ciudad Autónoma de Buenos Aires"
+              src="./assets/img/office-7.jpg"
+              alt="Biblioteca jurídica y pasillo principal de Castex Pauls Abogados en Barrio Norte, CABA"
               loading="lazy"
               class="w-full h-full object-cover object-center opacity-75"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/45 to-transparent lg:bg-gradient-to-r lg:from-[#0F172A] lg:via-[#0F172A]/90 lg:to-[#0F172A]/45"
+              class="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/45 to-transparent lg:bg-gradient-to-r lg:from-[#0F172A] lg:via-[#0F172A]/92 lg:to-[#0F172A]/50"
               aria-hidden="true"
             ></div>
           </div>
@@ -638,13 +633,18 @@
             </div>
 
             <div class="lg:col-span-5 flex lg:justify-end">
-              <div class="w-full max-w-sm rounded-xl border border-gold/45 bg-[#0F172A]/90 backdrop-blur-sm shadow-2xl p-5 sm:p-6 space-y-4">
-                <div class="flex items-center justify-between border-b border-white/10 pb-3">
-                  <span class="font-serif text-lg font-semibold text-white">Datos Directos</span>
-                  <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">CABA</span>
-                </div>
-                <div class="space-y-2.5 text-xs sm:text-sm text-slate-200">
-                  <p><strong class="text-white">Dirección:</strong> Cerrito 1290, Piso 9º (C1010AAZ)</p>
+              <div class="w-full max-w-sm rounded-xl overflow-hidden border border-gold/45 bg-[#0F172A]/92 backdrop-blur-sm shadow-2xl">
+                <img
+                  src="./assets/img/office-aerial.jpg"
+                  alt="Edificio de Castex Pauls Abogados en Cerrito 1290, Barrio Norte, Buenos Aires"
+                  loading="lazy"
+                  class="w-full h-44 object-cover object-center"
+                />
+                <div class="p-5 space-y-2 text-xs sm:text-sm text-slate-200">
+                  <div class="flex items-center justify-between border-b border-white/10 pb-2 mb-2">
+                    <span class="font-serif text-base font-semibold text-white">Cerrito 1290, Piso 9º</span>
+                    <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Barrio Norte</span>
+                  </div>
                   <p><strong class="text-white">Teléfono:</strong> <a href="tel:+541148164118" class="text-gold hover:underline">+54 11 4816-4118</a></p>
                   <p><strong class="text-white">Email:</strong> <a href="mailto:info@castexpauls.com.ar" class="text-gold hover:underline">info@castexpauls.com.ar</a></p>
                   <p><strong class="text-white">Horario:</strong> Lun a Vie de 9:00 a 19:00 hs</p>
@@ -667,28 +667,14 @@
 
         <!-- Información Institucional y Contacto -->
         <div class="lg:col-span-5 space-y-6">
-          <div class="flex items-center gap-3">
-            <svg
-              viewBox="0 0 48 48"
-              class="h-12 w-12 rounded-full ring-2 ring-gold/65 bg-navy-light shadow-md shadow-black/40 shrink-0"
-              role="img"
-              aria-label="Monograma CP de Castex Pauls Abogados"
-            >
-              <circle cx="24" cy="24" r="23" fill="#0F172A" />
-              <circle cx="24" cy="24" r="19.5" fill="none" stroke="#B48A3E" stroke-opacity="0.45" stroke-width="1" />
-              <text
-                x="24"
-                y="29"
-                text-anchor="middle"
-                font-family="'Playfair Display', Georgia, serif"
-                font-weight="700"
-                font-size="15.5"
-                letter-spacing="0.5"
-                fill="#C59B27"
-              >CP</text>
-            </svg>
-            <div>
-              <p class="font-serif text-xl font-semibold text-white">Castex Pauls Abogados</p>
+          <div class="flex items-center gap-4">
+            <img
+              src="./assets/img/logo-castex-pauls-white.png"
+              alt="Castex Pauls Abogados"
+              class="h-10 sm:h-11 w-auto object-contain shrink-0"
+            />
+            <div class="border-l border-gold/40 pl-3.5">
+              <p class="font-serif text-base font-semibold text-white">Estudio Jurídico Penalista</p>
               <p class="text-[11px] uppercase tracking-[0.2em] text-gold font-semibold">Buenos Aires · Argentina</p>
             </div>
           </div>
@@ -818,11 +804,13 @@
       <!-- Header oscuro del Modal -->
       <div class="bg-navy px-6 py-6 sm:px-8 flex items-start justify-between gap-4 border-b border-gold/30">
         <div class="flex items-center gap-4 min-w-0">
-          <div
-            id="modal-member-initials"
-            class="w-14 h-14 rounded-full bg-navy-light border-2 border-gold text-gold font-serif text-xl font-semibold flex items-center justify-center shrink-0"
-          >
-            FC
+          <div class="w-16 h-16 rounded-xl overflow-hidden bg-navy-light border-2 border-gold shrink-0">
+            <img
+              id="modal-member-photo"
+              src="./assets/img/team-francisco-castex.jpg"
+              alt="Retrato profesional"
+              class="team-portrait w-full h-full object-cover object-top"
+            />
           </div>
           <div class="min-w-0">
             <span id="modal-member-role" class="block text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-1">
